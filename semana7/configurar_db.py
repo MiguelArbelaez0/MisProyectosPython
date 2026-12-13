@@ -129,11 +129,16 @@ for nombre, email, nit, saldo in usuarios_prueba:
     cursor.execute("""
     INSERT INTO usuarios (nombre, email, nit)
     VALUES (?, ?, ?)
+    ON CONFLICT(email) DO NOTHING
     """, (
         nombre,
         email,
         nit
     ))
+
+    # Si el correo existe, conserva el usuario y sus wallets sin cambios.
+    if cursor.rowcount == 0:
+        continue
 
     id_usuario = cursor.lastrowid
 
