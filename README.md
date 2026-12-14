@@ -73,10 +73,10 @@ Para ejemplos orientados a portafolio, consulta los proyectos principales destac
 
 **Miguel Arbeláez Vallejo**
 
-Desarrollador Full Stack con enfoque en backend
+Desarrollador Full Stack y móvil · [Portafolio](https://miguel-arbelaez-portfolio.onrender.com/#web)
 
 - GitHub: https://github.com/MiguelArbelaez0
-- LinkedIn: https://www.linkedin.com/in/miguel-arbelaez-v-57719542b/
+- LinkedIn: https://www.linkedin.com/in/miguel-arbel%C3%A1ez-vallejo-57719542b/
 
 ---
 
